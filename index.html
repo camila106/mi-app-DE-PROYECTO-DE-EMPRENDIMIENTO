@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MTC ♻️</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;700&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Librerías externas -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrious/4.0.2/qrious.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <img src="logo.png" alt="Logo MTC" class="logo">
+    <h1>♻️ MTC</h1>
+    <h2>Mantenimiento, Tecnología y Computadoras 💻⚡</h2>
+    <p>Transformando residuos electrónicos en un futuro más verde 🌍</p>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <!-- FORMULARIO -->
+    <section class="formulario">
+      <h2>📝 Registro de dispositivo</h2>
+
+      <label for="tipo">📦 Tipo de dispositivo</label>
+      <select id="tipo">
+        <option value="laptop">Laptop 💻</option>
+        <option value="desktop">PC de Escritorio 🖥️</option>
+        <option value="celular">Celular 📱</option>
+        <option value="tablet">Tablet 📲</option>
+      </select>
+
+      <label for="peso">⚖️ Peso (kg, opcional)</label>
+      <input type="number" id="peso" placeholder="Ejemplo: 1.5">
+
+      <label for="estado">⚙️ Estado</label>
+      <select id="estado">
+        <option value="funciona">Funciona ✅</option>
+        <option value="reparacion">Necesita reparación 🛠️</option>
+        <option value="irreparable">Irreparable ❌</option>
+      </select>
+
+      <label for="bateria">🔋 ¿Incluye batería?</label>
+      <select id="bateria">
+        <option value="no">No ❎</option>
+        <option value="si">Sí ✅</option>
+      </select>
+
+      <button id="calcularBtn">🚀 Calcular impacto</button>
+      <div id="resultado" class="resultado"></div>
+    </section>
+
+    <!-- LISTA DE DISPOSITIVOS -->
+    <section class="registro">
+      <h2>📋 Dispositivos registrados</h2>
+      <ul id="lista"></ul>
+      <canvas id="qrCanvas" style="display:none;"></canvas>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section class="dashboard">
+      <h2>📊 Dashboard de Impacto</h2>
+      <div class="graficas">
+        <canvas id="graficaCO2"></canvas>
+        <canvas id="graficaDispositivos"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    🌱 Proyecto escolar – MTC © 2025
+  </footer>
+
+  <!-- SCRIPT -->
+  <script src="script.js"></script>
+</body>
+</html>
